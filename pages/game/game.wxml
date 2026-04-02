@@ -1,0 +1,27 @@
+<view class="container">
+  <view class="title">欢迎来到猜数字小游戏</view>
+  <view class="input-area">
+    <input class="input" type="number" placeholder="请输入0-100之间的数字" bindinput="inputChange" value="{{inputValue}}" disabled="{{gameOver}}"/>
+    <button class="submit-btn" bindtap="submitGuess" disabled="{{gameOver}}" wx:if="{{!gameOver}}">提交</button>
+    <button class="restart-btn" bindtap="restartGame" wx:else>重新开始</button>
+  </view>
+  <view class="history" wx:if="{{history.length > 0}}">
+    <view class="history-title">猜数字历史</view>
+    <view class="history-list">
+      <view class="history-item" wx:for="{{history}}" wx:key="index">
+        <view class="history-round">第{{index + 1}}回合：</view>
+        <view class="history-number">{{item.number}}</view>
+        <view class="history-result" style="color: {{item.result === '猜对了！' ? '#4CAF50' : (item.result === '大了！' ? '#F44336' : '#FF9800')}};">
+          {{item.result}}
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="chances" wx:if="{{!gameOver}}">剩余机会：{{chances}}次</view>
+  <view class="game-result" wx:if="{{gameOver}}">
+    <view class="result-text" style="color: {{isWon ? '#4CAF50' : '#F44336'}};">
+      {{isWon ? '恭喜你猜对了！' : '很遗憾，机会用完了！'}}
+    </view>
+    <view class="answer" wx:if="!isWon">正确答案是：{{targetNumber}}</view>
+  </view>
+</view>

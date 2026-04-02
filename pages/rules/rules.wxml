@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="title">游戏规则</view>
+  <view class="rules-card">
+    <view class="rule-item">
+      <view class="rule-number">1</view>
+      <view class="rule-content">系统会随机生成一个0-100之间的数字让玩家猜。</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-number">2</view>
+      <view class="rule-content">玩家共有8次机会。</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-number">3</view>
+      <view class="rule-content">在8次之内猜到则游戏成功。</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-number">4</view>
+      <view class="rule-content">点击"开始游戏"进入游戏画面。</view>
+    </view>
+  </view>
+</view>

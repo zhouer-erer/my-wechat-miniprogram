@@ -1,0 +1,9 @@
+<view class="container">
+  <view class="title">开发者信息</view>
+  <view class="info-card">
+    <view class="info-item">
+      <view class="info-label">开发者：</view>
+      <view class="info-value">周鹅</view>
+    </view>
+  </view>
+</view>
