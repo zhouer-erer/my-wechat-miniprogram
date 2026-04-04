@@ -79,8 +79,11 @@
 
 
 ## 截图展示
+<img width="523" height="1055" alt="image" src="https://github.com/user-attachments/assets/95e2f8b1-b84b-44c3-bed9-2351f7037268" />
+<img width="512" height="1086" alt="image" src="https://github.com/user-attachments/assets/bf89a70d-1407-4198-a60b-e05b8cd72b90" />
+<img width="511" height="1050" alt="image" src="https://github.com/user-attachments/assets/2757f562-e4c2-4e3d-a615-3607d45d3f76" />
 
-（此处可添加小程序页面截图）
+
 
 ## 许可证
 
