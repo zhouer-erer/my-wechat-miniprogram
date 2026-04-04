@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="header">
+    <text class="title">广州招聘信息</text>
+  </view>
+  
+  <view class="job-list">
+    <view class="job-item" wx:for="{{jobList}}" wx:key="id">
+      <view class="job-header">
+        <text class="job-title">{{item.title}}</text>
+        <text class="job-salary">{{item.salary}}</text>
+      </view>
+      <text class="job-company">{{item.company}}</text>
+      <text class="job-address">{{item.address}}</text>
+      <view class="job-tags">
+        <text class="tag" wx:for="{{item.tags}}" wx:key="*this">{{item}}</text>
+      </view>
+    </view>
+  </view>
+</view>

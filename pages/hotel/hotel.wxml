@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="header">
+    <text class="title">广州酒店住宿</text>
+  </view>
+  
+  <view class="shop-list">
+    <view class="shop-item" wx:for="{{shopList}}" wx:key="id">
+      <image src="{{item.image}}" class="shop-image"></image>
+      <view class="shop-info">
+        <text class="shop-name">{{item.name}}</text>
+        <text class="shop-address">{{item.address}}</text>
+        <text class="shop-price">参考价格：{{item.price}}</text>
+      </view>
+    </view>
+  </view>
+</view>

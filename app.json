@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/food/food",
+    "pages/study/study",
+    "pages/decoration/decoration",
+    "pages/bath/bath",
+    "pages/car/car",
+    "pages/ktv/ktv",
+    "pages/hotel/hotel",
+    "pages/job/job",
+    "pages/wedding/wedding"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "广州本地宝",
+    "navigationBarTextStyle": "black"
+  },
+  "sitemapLocation": "sitemap.json"
+}

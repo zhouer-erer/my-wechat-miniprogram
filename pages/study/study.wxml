@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="header">
+    <text class="title">广州图书馆</text>
+  </view>
+  
+  <view class="library-list">
+    <view class="library-item" wx:for="{{libraryList}}" wx:key="id">
+      <image src="{{item.image}}" class="library-image"></image>
+      <view class="library-info">
+        <text class="library-name">{{item.name}}</text>
+        <text class="library-address">{{item.address}}</text>
+        <text class="library-hours">{{item.hours}}</text>
+      </view>
+    </view>
+  </view>
+</view>

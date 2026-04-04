@@ -1,0 +1,15 @@
+<view class="container">
+  <view class="header">
+    <text class="title">广州特色美食</text>
+  </view>
+  
+  <view class="food-list">
+    <view class="food-item" wx:for="{{foodList}}" wx:key="id">
+      <image src="{{item.image}}" class="food-image"></image>
+      <view class="food-info">
+        <text class="food-name">{{item.name}}</text>
+        <text class="food-desc">{{item.description}}</text>
+      </view>
+    </view>
+  </view>
+</view>
