@@ -1,0 +1,20 @@
+# 微信开发者工具自动生成的敏感/缓存文件
+/.vscode/
+/.idea/
+/node_modules/
+/package-lock.json
+/yarn.lock
+# 小程序敏感配置（关键！）
+/project.config.json       # 包含appid、项目配置，禁止上传
+/project.private.config.json # 私有配置，禁止上传
+# 本地测试文件、日志
+*.log
+*.tmp
+# 本地音频/视频大文件（可选，根据需求保留）
+/audio/
+/video/
+# 系统文件
+.DS_Store
+Thumbs.db
+# 微信开发者工具运行缓存
+/.wx/

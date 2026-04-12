@@ -1,0 +1,139 @@
+.container {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* 顶部封面图 */
+.header-cover {
+  position: relative;
+  height: 300rpx;
+  margin-bottom: 20rpx;
+}
+
+.cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cover-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30rpx;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  color: white;
+}
+
+.date {
+  font-size: 24rpx;
+  margin-bottom: 10rpx;
+  opacity: 0.9;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 5rpx;
+}
+
+.subtitle {
+  font-size: 22rpx;
+  opacity: 0.8;
+}
+
+/* 歌曲排行榜 */
+.song-list {
+  background-color: white;
+  border-radius: 12rpx;
+  margin: 0 20rpx;
+  padding: 20rpx 0;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.song-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+  position: relative;
+}
+
+.song-item:last-child {
+  border-bottom: none;
+}
+
+.song-rank {
+  width: 50rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #999;
+  margin-right: 20rpx;
+  text-align: center;
+}
+
+.song-item:nth-child(1) .song-rank,
+.song-item:nth-child(2) .song-rank,
+.song-item:nth-child(3) .song-rank {
+  color: #ff4d4f;
+}
+
+.song-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.song-cover {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 8rpx;
+  margin-right: 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+.song-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.song-name {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 5rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.song-artist {
+  font-size: 22rpx;
+  color: #999;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.song-actions {
+  margin-left: 20rpx;
+}
+
+.play-icon {
+  font-size: 32rpx;
+  color: #999;
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #f5f5f5;
+  transition: all 0.3s ease;
+}
+
+.play-icon:hover {
+  background-color: #e6e6e6;
+  transform: scale(1.1);
+}

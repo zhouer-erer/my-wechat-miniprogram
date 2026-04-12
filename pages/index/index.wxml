@@ -1,0 +1,48 @@
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <view class="search-input">
+      <text class="search-icon">🔍</text>
+      <input placeholder="搜索音乐" placeholder-class="placeholder" bindinput="onSearchInput" bindconfirm="onSearch"/>
+    </view>
+  </view>
+
+  <!-- 每日推荐 -->
+  <view class="recommend-section">
+    <view class="section-header">
+      <view class="header-left">
+        <text class="section-title">每日推荐</text>
+        <text class="recommend-date">{{currentDate}}</text>
+      </view>
+      <text class="section-more" bindtap="onMoreRecommend">查看全部 ></text>
+    </view>
+    <scroll-view class="recommend-scroll" scroll-x="true">
+      <view class="recommend-item" wx:for="{{recommendSongs}}" wx:key="{{index}}" bindtap="onSongTap" data-song="{{item}}">
+        <view class="song-cover-container">
+          <image class="song-cover" src="{{item.cover}}"></image>
+          <view class="song-rank">{{index + 1}}</view>
+          <view class="play-icon" bindtap="onPlayIconTap" data-song="{{item}}">▶</view>
+        </view>
+        <view class="song-info">
+          <text class="song-name">{{item.name}}</text>
+          <text class="song-artist">{{item.artist}}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 热门合集 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">热门合集</text>
+      <text class="section-more" bindtap="onMoreClick">更多 ></text>
+    </view>
+    <view class="playlist-grid">
+      <view class="playlist-item" wx:for="{{playlists}}" wx:key="{{index}}" bindtap="onPlaylistTap" data-playlist="{{item}}">
+        <image class="playlist-cover" src="{{item.cover}}"></image>
+        <text class="playlist-name">{{item.name}}</text>
+        <text class="playlist-count">{{item.count}}首</text>
+      </view>
+    </view>
+  </view>
+</view>

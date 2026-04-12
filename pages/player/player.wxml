@@ -1,0 +1,37 @@
+<view class="container">
+  <!-- 歌曲封面 -->
+  <view class="cover-container">
+    <image class="song-cover {{isPlaying ? 'playing' : ''}}" src="{{currentSong.cover}}"></image>
+    <view class="cover-shadow"></view>
+  </view>
+
+  <!-- 歌曲信息 -->
+  <view class="song-info">
+    <view>
+      <text class="song-name">{{currentSong.name}}</text>
+    </view>
+    <view>
+      <text class="song-artist">{{currentSong.artist}}</text>
+  </view>
+  </view>
+
+  <!-- 进度条 -->
+  <view class="progress-container">
+    <text class="time">{{formatTime(currentTime)}}</text>
+    <view class="progress-bar" bindtap="onProgressTap">
+      <view class="progress-background"></view>
+      <view class="progress-current" style="width: {{progressWidth}}%"></view>
+      <view class="progress-handle" style="left: {{progressWidth}}%"></view>
+    </view>
+    <text class="time">{{formatTime(duration)}}</text>
+  </view>
+
+  <!-- 控制按钮 -->
+  <view class="controls">
+    <view class="control-btn" bindtap="onModeChange">🔄</view>
+    <view class="control-btn" bindtap="onPrev">⏮</view>
+    <view class="control-btn play-btn" bindtap="onPlayPause">{{isPlaying ? '⏸' : '▶'}}</view>
+    <view class="control-btn" bindtap="onNext">⏭</view>
+    <view class="control-btn">⭐</view>
+  </view>
+</view>
