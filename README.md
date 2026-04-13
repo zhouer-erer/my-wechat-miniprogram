@@ -59,7 +59,11 @@
 
 ## 预览效果
 
-![首页](https://picsum.photos/400/600?random=1)
-![播放器](https://picsum.photos/400/600?random=2)
-![播放列表](https://picsum.photos/400/600?random=3)
-![每日推荐](https://picsum.photos/400/600?random=4)
+<img width="430" height="859" alt="image" src="https://github.com/user-attachments/assets/2335cc59-8bd0-47f0-af77-c1be09df2831" />
+<img width="420" height="859" alt="image" src="https://github.com/user-attachments/assets/265bd728-e047-4fc6-a848-62e937eac466" />
+<img width="427" height="857" alt="image" src="https://github.com/user-attachments/assets/95d10e86-bc55-477c-a269-ab0393a21593" />
+<img width="412" height="812" alt="image" src="https://github.com/user-attachments/assets/16c6ca12-01f9-4592-b542-6193d63c5a1b" />
+
+
+
+
